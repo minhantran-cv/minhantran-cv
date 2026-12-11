@@ -10,6 +10,6 @@ Mình thực hành và ghi lại những gì học được về Linux, Docker v
 
 ## Liên kết
 
-Website: https://minhan45cd37e9-web.github.io/
+Website: https://minhantran-cv.github.io/
 
-Mã nguồn trang web: https://github.com/minhan45cd37e9-web/minhan45cd37e9-web.github.io
+Mã nguồn trang web: https://github.com/minhantran-cv/minhantran-cv.github.io
