@@ -1,16 +1,15 @@
-## Hi there 👋
+# Xin chào, mình là Minh An Tran
 
-<!--
-**minhan45cd37e9-web/minhan45cd37e9-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mình thực hành và ghi lại những gì học được về Linux, Docker và hạ tầng.
 
-Here are some ideas to get you started:
+## Mình đang làm
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Linux Desktop Lab**: môi trường Ubuntu chạy trong Docker, truy cập qua RDP để thử nghiệm công cụ phát triển và làm việc từ xa.
+
+**Trang cá nhân**: website tĩnh viết bằng HTML và CSS, xuất bản qua GitHub Pages.
+
+## Liên kết
+
+Website: https://minhan45cd37e9-web.github.io/
+
+Mã nguồn trang web: https://github.com/minhan45cd37e9-web/minhan45cd37e9-web.github.io
